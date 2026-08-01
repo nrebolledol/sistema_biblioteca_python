@@ -28,3 +28,9 @@ devoluciones y cálculo de multas.
 
 Coloque un punto de interrupción en una línea y seleccione
 "Run and Debug" en Visual Studio Code.
+
+## Control de versiones y colaboración
+
+Este proyecto utiliza Git y GitHub para registrar los cambios realizados en el código. El trabajo se organiza mediante ramas independientes, permitiendo desarrollar nuevas funciones sin modificar directamente la versión principal del sistema.
+
+Los cambios son revisados mediante Pull Requests antes de incorporarse a la rama principal.
